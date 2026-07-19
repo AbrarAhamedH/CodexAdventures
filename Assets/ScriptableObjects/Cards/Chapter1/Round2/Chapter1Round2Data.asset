@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e452539bf024f634698bc9e06ef94a67, type: 3}
+  m_Name: Chapter1Round2Data
+  m_EditorClassIdentifier: Assembly-CSharp::RoundData
+  setACards:
+  - {fileID: 11400000, guid: bfd6f1cf9ef5f2446ba8720001f9624e, type: 2}
+  - {fileID: 11400000, guid: 0e5f9c4769115544ca058c9816caac3f, type: 2}
+  - {fileID: 11400000, guid: 7ff07da669843354b97ae3dacff8c763, type: 2}
+  - {fileID: 11400000, guid: 8752ac105a6e73c44b18d848168428f0, type: 2}
+  - {fileID: 11400000, guid: b8cb785556d96d647bd0d7dd1a462827, type: 2}
+  setBCards:
+  - {fileID: 11400000, guid: 2f292ec426dd7aa4696f70cbee6c6a8d, type: 2}
+  - {fileID: 11400000, guid: de93f5ccbdf9c64499356ec4b4d4f0cb, type: 2}
+  - {fileID: 11400000, guid: 923b5ed66ba64314d910756ca131de2b, type: 2}
+  - {fileID: 11400000, guid: bb7e6a15c9d402e49a98788965805b11, type: 2}
+  - {fileID: 11400000, guid: 5fa14d4c615931c4fb1962645c714147, type: 2}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "125957974740",
+    "project_id": "fantasycardgame-c4c73",
+    "storage_bucket": "fantasycardgame-c4c73.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:125957974740:android:02f6725db462395fa22941",
+        "android_client_info": {
+          "package_name": "com.YourCompany.FantasyCardGame"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeugwga4LI8iK4TQ-D7BLvdPvUgquPV_Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e09f9a1248e889444a36fee63325a4ad, type: 3}
+  m_Name: Chapter3Data
+  m_EditorClassIdentifier: Assembly-CSharp::ChapterData
+  chapterTitle: Necropolis
+  infoPanelTitleColor: {r: 0.4117647, g: 0.4117647, b: 0.4117647, a: 1}
+  infoPanelTitleFont: {fileID: 11400000, guid: 40521200895724bf688c4a63c2f5ade0, type: 2}
+  chapterNumber: 3
+  round1: {fileID: 11400000, guid: 7e7e10224a60cc04e85f0b5e429f21a2, type: 2}
+  round2: {fileID: 11400000, guid: d6a3adaa8db33954d87cbc394474ab07, type: 2}
+  round3: {fileID: 11400000, guid: 19e59943dd2ec0f4daca30eb938fe4b4, type: 2}
+  corruptionMax: 100
+  manaMax: 9
+  chapterBackgroundSprite: {fileID: -8203722130712116722, guid: 45b78623e6f11114dbf0a0595cc06d68, type: 3}
+  chapterGameplayMusic: {fileID: 8300000, guid: 05cad416451ec91468fac3bc5bddfdb1, type: 3}
+  enemyProfileSprite: {fileID: -7507039751787977343, guid: 781f9d31913895c408b62185242826a4, type: 3}

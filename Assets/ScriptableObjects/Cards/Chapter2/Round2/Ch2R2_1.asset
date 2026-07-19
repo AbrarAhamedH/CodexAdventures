@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0928bd3af51e572479316450d15dbabb, type: 3}
+  m_Name: Ch2R2_1
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  matchID: 1
+  element: 0
+  role: 1
+  atk: 13
+  description: The original flame that burns truth into record, so that history that
+    cannot be altered.
+  cardFrontSprite: {fileID: 0}
+  cardArtSprite: {fileID: 8732948998189413485, guid: c3d9c335fc184fe4483cce8148c383d2, type: 3}
+  elementIconSprite: {fileID: 21300000, guid: 53862eee291164d249363b52a2db5052, type: 3}
+  elementBorderSprite: {fileID: 21300000, guid: 74670eb495c42448db0be880cfa86790, type: 3}
+  cornerTopLeftSprite: {fileID: 21300000, guid: d0acee3fdc3e044428d3926d924bb599, type: 3}
+  cornerTopRightSprite: {fileID: 0}
+  cornerBottomLeftSprite: {fileID: 0}
+  cornerBottomRightSprite: {fileID: 21300000, guid: 20246be9da0244b048cd51c1ea253e14, type: 3}

@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "772964062130",
+    "firebase_url": "https://middle-earth-adventures-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "middle-earth-adventures",
+    "storage_bucket": "middle-earth-adventures.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:772964062130:android:730efa43a066a85da90aab",
+        "android_client_info": {
+          "package_name": "com.company.middle_earth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcVK0ZmK_OLYtz3f86TT75O4VCMAcWe4M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

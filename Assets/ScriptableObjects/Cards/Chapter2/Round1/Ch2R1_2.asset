@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0928bd3af51e572479316450d15dbabb, type: 3}
+  m_Name: Ch2R1_2
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  matchID: 2
+  element: 2
+  role: 1
+  atk: 12
+  description: A warrior who carves  subterranean tunnels through sealed terrain,
+    destabilizing defenses.
+  cardFrontSprite: {fileID: 0}
+  cardArtSprite: {fileID: -2898987959630235845, guid: 9ea962aff80af96489fad3990a2148c8, type: 3}
+  elementIconSprite: {fileID: 21300000, guid: 03c62cb4065824161b34b418b0417b05, type: 3}
+  elementBorderSprite: {fileID: 21300000, guid: be53c2d198c7d4210888d879a530f0f7, type: 3}
+  cornerTopLeftSprite: {fileID: 21300000, guid: b486c85d5c92e45838eef8764881adf9, type: 3}
+  cornerTopRightSprite: {fileID: 0}
+  cornerBottomLeftSprite: {fileID: 0}
+  cornerBottomRightSprite: {fileID: 21300000, guid: 248933b45b7974c8c997b8cf8ded5346, type: 3}
